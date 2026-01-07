@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ucapan Ulang Tahun</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Langit Malam Pixel -->
+    <div class="night-sky"></div>
+    
+    <!-- Tablet Container -->
+    <div class="tablet-container">
+        <!-- Casing Kucing Pixel Art -->
+        <div class="cat-casing">
+            <!-- Ears -->
+            <div class="cat-ear cat-ear-left"></div>
+            <div class="cat-ear cat-ear-right"></div>
+            <!-- Eyes -->
+            <div class="cat-eye cat-eye-left"></div>
+            <div class="cat-eye cat-eye-right"></div>
+            <!-- Nose -->
+            <div class="cat-nose"></div>
+        </div>
+        
+        <!-- Tablet Screen -->
+        <div class="tablet-screen" id="tabletScreen">
+            <!-- Tombol Power Bulat -->
+            <button class="power-button" id="powerButton">
+                <span class="power-icon">●</span>
+            </button>
+            
+            <!-- Musik Player Pop-up -->
+            <div class="music-player" id="musicPlayer">
+                <div class="music-player-header">
+                    <div class="music-now-playing">Now Playing</div>
+                    <button class="music-close" id="musicClose">×</button>
+                </div>
+                <div class="music-info">
+                    <div class="music-title">Happy Birthday Song</div>
+                    <div class="music-artist">Special For You</div>
+                </div>
+                <audio id="backgroundMusic" loop>
+                    <source src="assets/music.mp3" type="audio/mpeg">
+                    Your browser does not support the audio element.
+                </audio>
+                <div class="music-controls">
+                    <button class="music-btn" id="musicPlayPause">▶</button>
+                </div>
+            </div>
+            
+            <!-- Screen Content -->
+            <div class="screen-content" id="screenContent">
+                <!-- Loading Screen -->
+                <div class="screen-view" id="loadingScreen">
+                    <div class="loading-container">
+                        <div class="loading-text">Loading...</div>
+                        <div class="loading-bar">
+                            <div class="loading-progress" id="loadingProgress"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Dandelion Animation Screen -->
+                <div class="screen-view" id="dandelionScreen">
+                    <canvas id="dandelionCanvas"></canvas>
+                    <button class="next-button" id="nextButton1">Next →</button>
+                </div>
+                
+                <!-- Image Slider Screen -->
+                <div class="screen-view" id="sliderScreen">
+                    <div class="slider-container">
+                        <div class="slider-wrapper" id="sliderWrapper">
+                            <div class="slide active">
+                                <div class="slide-image-placeholder" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+                                <div class="slide-text">Senyum mu</div>
+                            </div>
+                            <div class="slide">
+                                <div class="slide-image-placeholder" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"></div>
+                                <div class="slide-text">Betapa indah nya diri mu</div>
+                            </div>
+                            <div class="slide">
+                                <div class="slide-image-placeholder" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);"></div>
+                                <div class="slide-text">Kau begitu istimewa</div>
+                            </div>
+                            <div class="slide">
+                                <div class="slide-image-placeholder" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);"></div>
+                                <div class="slide-text">Bersinar seperti bintang</div>
+                            </div>
+                            <div class="slide">
+                                <div class="slide-image-placeholder" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);"></div>
+                                <div class="slide-text">Selamat Ulang Tahun</div>
+                            </div>
+                        </div>
+                        <div class="slider-indicators" id="sliderIndicators"></div>
+                        <button class="next-button" id="nextButton2">Next →</button>
+                    </div>
+                </div>
+                
+                <!-- Romantic Text Screen -->
+                <div class="screen-view" id="textScreen">
+                    <div class="text-container">
+                        <div class="romantic-text" id="romanticText1">
+                            <p>Di hari spesialmu ini, aku ingin mengucapkan selamat ulang tahun yang penuh kebahagiaan dan cinta.</p>
+                            <p>Setiap detik bersamamu adalah anugerah, setiap senyummu adalah sinar yang menerangi hariku.</p>
+                            <p>Semoga di usia yang baru ini, kau selalu dikelilingi kebahagiaan, kesehatan, dan cinta yang tiada habisnya.</p>
+                        </div>
+                        <div class="romantic-text hidden" id="romanticText2">
+                            <p>Aku bersyukur bisa mengenalmu, melihatmu tersenyum, mendengarkan tawamu yang indah.</p>
+                            <p>Kau adalah seseorang yang membuat hari-hariku penuh warna, yang membuat hatiku berdetak lebih cepat.</p>
+                            <p>Di tahun baru kehidupanmu ini, semoga semua impianmu terwujud dan kau selalu menjadi versi terbaik dari dirimu sendiri.</p>
+                        </div>
+                        <button class="next-button" id="nextButton3">Next →</button>
+                        <button class="end-button hidden" id="endButton">End</button>
+                    </div>
+                </div>
+                
+                <!-- Final Animation Screen -->
+                <div class="screen-view" id="finalScreen">
+                    <canvas id="finalCanvas"></canvas>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
